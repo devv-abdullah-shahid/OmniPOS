@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1765769022154,
+    "name": "abdullah",
+    "phone": "3265120120",
+    "totalSpent": 0.88,
+    "visitCount": 2,
+    "lastVisit": "2026-03-20T02:54:13.093Z",
+    "tier": "Retail",
+    "discount_rate": 0
+  },
+  {
+    "id": 1773975326885,
+    "name": "talha",
+    "phone": "3265123123",
+    "totalSpent": 1.8,
+    "visitCount": 2,
+    "lastVisit": "2026-03-20T03:03:10.083Z"
+  },
+  {
+    "id": 1773975695945,
+    "name": "talha",
+    "phone": "3265312312",
+    "totalSpent": 2,
+    "visitCount": 1,
+    "lastVisit": "2026-03-20T03:01:35.945Z"
+  }
+]

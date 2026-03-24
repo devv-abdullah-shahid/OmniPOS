@@ -1,0 +1,122 @@
+[
+  {
+    "date": "2025-12-15T02:39:07.501Z",
+    "salesperson": "Admin User",
+    "type": "sale",
+    "items": [
+      {
+        "id": 11041,
+        "paint_number": "0501",
+        "product_name": "Brilliant White",
+        "sub_category": "Gallon",
+        "sales_price": 1,
+        "actual_price": 1,
+        "quantity": 1
+      }
+    ],
+    "subtotal": 1,
+    "discount": 12,
+    "discountAmount": 0.12,
+    "total": 0.88,
+    "profit": 0,
+    "customerName": "",
+    "customerPhone": "",
+    "id": 1765766347501
+  },
+  {
+    "date": "2026-03-20T02:54:12.961Z",
+    "salesperson": "Admin User",
+    "type": "return",
+    "items": [
+      {
+        "id": 31329,
+        "paint_number": "18",
+        "product_name": "Steel Grey",
+        "sub_category": "Quarter",
+        "sales_price": 0,
+        "actual_price": 0,
+        "quantity": 1
+      }
+    ],
+    "subtotal": 0,
+    "discount": 0,
+    "discountAmount": 0,
+    "total": 0,
+    "profit": 0,
+    "customerName": "abdullah",
+    "customerPhone": "3265120120",
+    "id": 1773975252961
+  },
+  {
+    "date": "2026-03-20T02:55:26.778Z",
+    "salesperson": "Admin User",
+    "type": "sale",
+    "items": [
+      {
+        "id": 31329,
+        "paint_number": "18",
+        "product_name": "Steel Grey",
+        "sub_category": "Quarter",
+        "sales_price": 0,
+        "actual_price": 0,
+        "quantity": 2
+      }
+    ],
+    "subtotal": 0,
+    "discount": 10,
+    "discountAmount": 0,
+    "total": 0,
+    "profit": 0,
+    "customerName": "talha",
+    "customerPhone": "3265123123",
+    "id": 1773975326778
+  },
+  {
+    "date": "2026-03-20T03:01:35.909Z",
+    "salesperson": "Admin User",
+    "type": "sale",
+    "items": [
+      {
+        "id": 30001,
+        "paint_number": "W-0301",
+        "product_name": "Mulberry",
+        "sub_category": "Quarter",
+        "sales_price": 2,
+        "actual_price": 1,
+        "quantity": 1
+      }
+    ],
+    "subtotal": 2,
+    "discount": 0,
+    "discountAmount": 0,
+    "total": 2,
+    "profit": 1,
+    "customerName": "talha",
+    "customerPhone": "3265312312",
+    "id": 1773975695909
+  },
+  {
+    "date": "2026-03-20T03:03:10.010Z",
+    "salesperson": "Admin User",
+    "type": "sale",
+    "items": [
+      {
+        "id": 30001,
+        "paint_number": "W-0301",
+        "product_name": "Mulberry",
+        "sub_category": "Quarter",
+        "sales_price": 2,
+        "actual_price": 1,
+        "quantity": 1
+      }
+    ],
+    "subtotal": 2,
+    "discount": 10,
+    "discountAmount": 0.2,
+    "total": 1.8,
+    "profit": 1,
+    "customerName": "talha",
+    "customerPhone": "3265123123",
+    "id": 1773975790010
+  }
+]

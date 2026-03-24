@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Admin User",
+    "email": "admin@admin.com",
+    "password": "2421dcc6565219b865f342098ef21f1a:f9ce626cb347784401ef5925e470dc5264c2b66bf6ccd861ade8e7a49a5afe59ae1113c86f5e2a7a74a99de2dcc852a30618cdbecd2f5464a5a5e9caa6b447cc",
+    "role": "Admin",
+    "lastLogin": "2026-03-23T13:39:21.567Z"
+  },
+  {
+    "id": 2,
+    "name": "Sales Person",
+    "email": "sales@sales.com",
+    "password": "0477ea44670e1efde01efd8f8cbad884:d51f5e15a399349dac1e5cb20d261189c4fc9e73f927700c4e555cdccc448be11fa03133672b1fdecb64d3f22f22d3f3809f621632398b96347fa10f419772fe",
+    "role": "Sales",
+    "lastLogin": "2026-03-20T01:51:56.697Z"
+  },
+  {
+    "id": 3,
+    "name": "Stock Manager",
+    "email": "stock@stock.com",
+    "password": "12f0cfcd1da68e320e6aaebbcb13a03f:cf18b9420922c1e2c9e43e1fbfeba5967c9c8af2786e0df6a631d3d454cbec0b368ee56f524f5da70c1868bfe2a5edbddc12f659905e7a71d24c6eefaf1f04a1",
+    "role": "Stock Manager",
+    "lastLogin": "2026-03-20T01:51:13.428Z"
+  }
+]

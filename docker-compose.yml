@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  pos-system:
+    build: .
+    container_name: offline-pos
+    ports:
+      - "8000:8000"
+    volumes:
+      # This is CRITICAL: Maps your local data JSON files into the container
+      # so your shop data isn't deleted when the container restarts!
+      - ./data:/app/data
+      - ./uploads:/app/uploads
+    restart: unless-stopped

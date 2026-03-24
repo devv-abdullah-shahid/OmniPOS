@@ -1,0 +1,30 @@
+{
+  "invoice": {
+    "companyName": "PAINT SHOP",
+    "tagline": "PAINT THE BEST",
+    "address": "KOTLI BEHRAM NEAR TOTAL PUMP KASHMIR ROAD SIALKOT",
+    "phone": "03016323207, 03316323207",
+    "footerText": "Thank you for shopping with us!",
+    "accentColor": [
+      212,
+      175,
+      55
+    ],
+    "showLogo": true
+  },
+  "companyName": "PAINT SHOP",
+  "address": "KOTLI BEHRAM NEAR TOTAL PUMP KASHMIR ROAD SIALKOT",
+  "tagline": "PAINT THE BEST",
+  "footerText": "Thank you for shopping with us!",
+  "phone": "",
+  "accentColor": [
+    212,
+    175,
+    55
+  ],
+  "showLogo": true,
+  "logoIcon": "Hammer",
+  "pdfSize": "thermal",
+  "pdfWidth": 80,
+  "pdfHeight": 200
+}
